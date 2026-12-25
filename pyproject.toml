@@ -1,0 +1,10 @@
+[project]
+name = "rolodex"
+version = "0.1.0"
+description = "A weekly digest that keeps your network warm"
+requires-python = ">=3.10"
+dependencies = []
+[project.optional-dependencies]
+ai = ["anthropic"]
+[project.scripts]
+rolodex = "rolodex.cli:main"
